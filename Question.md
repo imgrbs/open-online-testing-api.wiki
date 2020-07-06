@@ -26,7 +26,7 @@ for get all questions
 ```
 
 ___
-[POST] /question
+# [POST] /question
 for creating a question
 
 ## example request 
