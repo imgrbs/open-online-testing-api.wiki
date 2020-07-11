@@ -2,7 +2,7 @@
 ## Request Body Example
 **POST** `/exam`
 
-`
+```json
 {
   "name": "ข้อสอบเพิ่มความรู้ชุดที่ 1",
   "questionsId": [
@@ -14,13 +14,13 @@
     "history"
   ]
 }
-`
+```
 
 # Get All Exam
 ## Response Body Example
 **GET** `/exams`
 
-`
+```json
 {
   "exams": [
     {
@@ -94,5 +94,5 @@
     }
   ]
 }
-`
+```
 
