@@ -1,27 +1,60 @@
 # [GET] /questions
 for get all questions
 
-## example response
+## Example response
 ```json
 [
-    {
-        "id": "5f03163c00657756d47d0884",
-        "type": "text",
-        "questionText": "1 + 1 = ?"
-    },
-    {
-        "id": "5f03164100657756d47d0885",
-        "type": "choice",
-        "questionText": "1 + 1 = ?",
-        "choices": [
-            "1",
-            "2",
-            "3"
-        ],
-        "correctChoicePositions": [
-            1
-        ]
-    }
+  {
+    "id": 1,
+    "name": "If you have 20 harems, what place that you must go?",
+    "type": "objective",
+    "choices": [
+      {
+        "id": 1,
+        "label": "Berlin",
+        "isCorrectAnswer": false
+      },
+      {
+        "id": 2,
+        "label": "Leipzig",
+        "isCorrectAnswer": false
+      },
+      {
+        "id": 3,
+        "label": "Munich",
+        "isCorrectAnswer": true
+      },
+      {
+        "id": 4,
+        "label": "Zurich",
+        "isCorrectAnswer": false
+      }
+    ],
+    "categories": [
+      {
+        "label": "history",
+        "backgroundColor": "#2d2a4a",
+        "color": "#ffffff"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Why 1+1 = 10 in your opinion?",
+    "type": "subjective",
+    "categories": [
+      {
+        "label": "computer",
+        "backgroundColor": "#2d2a4a",
+        "color": "#ffffff"
+      },
+      {
+        "label": "math",
+        "backgroundColor": "#000000",
+        "color": "#ffffff"
+      }
+    ]
+  }
 ]
 ```
 
@@ -29,14 +62,33 @@ ___
 # [POST] /question
 for creating a question
 
-## example request 
+## Request Body Example 
 for create a choice question
 ```json
 {
-    "type": "choice",
-    "questionText": "1 + 1 = ?",
-    "choices": ["1", "2", "3"],
-    "correctChoicePositions": [1] // index
+  "name": "If you have 20 harems, what place that you must go?",
+  "type": "objective",
+  "choices": [
+    {
+      "label": "Berlin",
+      "isCorrectAnswer": false
+    },
+    {
+      "label": "Leipzig",
+      "isCorrectAnswer": false
+    },
+    {
+      "label": "Munich",
+      "isCorrectAnswer": true
+    },
+    {
+      "label": "Zurich",
+      "isCorrectAnswer": false
+    }
+  ],
+  "categories": [
+    "history"
+  ]
 }
 ```
 for create a text question
@@ -47,7 +99,7 @@ for create a text question
 }
 ```
 
-## example response
+## Request Body Example 
 for creating a choice question
 ```json
 {
