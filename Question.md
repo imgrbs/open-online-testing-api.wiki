@@ -62,8 +62,20 @@ ___
 # [POST] /question
 for creating a question
 
+
+
 ## Request Body Example 
 for create a choice question
+
+Content-type: "application/json"
+Request Body
+| attribute  | type                      | description                            |
+|------------|---------------------------|----------------------------------------|
+| name       | String                    | question text                          |
+| type       | "objective", "subjective" | subjective ข้อเขียน, objective ข้อช้อยส์    |
+| choices    | [Choice]                  | รายการของตัวเลือก (สำหรับ objective type) |
+| categories | [Category]              | รายการของประเภทคำถาม                   |
+
 ```json
 {
   "name": "If you have 20 harems, what place that you must go?",
