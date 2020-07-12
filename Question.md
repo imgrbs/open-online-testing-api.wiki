@@ -7,7 +7,7 @@ for get all questions
   {
     "id": 1,
     "name": "If you have 20 harems, what place that you must go?",
-    "type": "objective",
+    "type": "OBJECTIVE",
     "choices": [
       {
         "id": 1,
@@ -41,7 +41,7 @@ for get all questions
   {
     "id": 2,
     "name": "Why 1+1 = 10 in your opinion?",
-    "type": "subjective",
+    "type": "SUBJECTIVE",
     "categories": [
       {
         "label": "computer",
@@ -62,24 +62,20 @@ ___
 # [POST] /question
 for creating a question
 
-
-
-## Request Body Example 
-for create a choice question
-
 Content-type: "application/json"
 Request Body
 | attribute  | type                      | description                            |
 |------------|---------------------------|----------------------------------------|
 | name       | String                    | question text                          |
-| type       | "objective", "subjective" | subjective ข้อเขียน, objective ข้อช้อยส์    |
+| type       | "OBJECTIVE", "SUBJECTIVE" | SUBJECTIVE ข้อเขียน, OBJECTIVE ข้อช้อยส์    |
 | choices    | [Choice]                  | รายการของตัวเลือก (สำหรับ objective type) |
-| categories | [Category]              | รายการของประเภทคำถาม                   |
+| categories | [Category]                | รายการของประเภทคำถาม                   |
 
+## Request Body Example 
 ```json
 {
   "name": "If you have 20 harems, what place that you must go?",
-  "type": "objective",
+  "type": "OBJECTIVE",
   "choices": [
     {
       "label": "Berlin",
@@ -103,37 +99,34 @@ Request Body
   ]
 }
 ```
-for create a text question
-```json
-{
-    "type": "text",
-    "questionText": "1 + 1 = ?"
-}
-```
 
-## Request Body Example 
-for creating a choice question
+## Example Response Body
+Content-type: application/json
+Http Status: 201 (CREATED)
 ```json
 {
-    "id": "5f03164100657756d47d0885",
-    "type": "choice",
-    "questionText": "1 + 1 = ?",
-    "choices": [
-        "1",
-        "2",
-        "3"
-    ],
-    "correctChoicePositions": [
-        1
-    ]
-}
-```
-
-for creating a text question
-```json
-{
-    "id": "5f03163c00657756d47d0884",
-    "type": "text",
-    "questionText": "1 + 1 = ?"
+  "name": "If you have 20 harems, what place that you must go?",
+  "type": "OBJECTIVE",
+  "choices": [
+    {
+      "label": "Berlin",
+      "isCorrectAnswer": false
+    },
+    {
+      "label": "Leipzig",
+      "isCorrectAnswer": false
+    },
+    {
+      "label": "Munich",
+      "isCorrectAnswer": true
+    },
+    {
+      "label": "Zurich",
+      "isCorrectAnswer": false
+    }
+  ],
+  "categories": [
+    "history"
+  ]
 }
 ```
