@@ -7,30 +7,30 @@
   "name": "ข้อสอบเพิ่มความรู้ชุดที่ 1",
   "description": "set A 1",
   "questions": [
-      {
-    "id": "5f0cb92ac72c830800e0ef80",
-    "name": "If you have 20 harems, what place that you must go?",
-    "type": "OBJECTIVE",
-    "attributes": null,
-    "choices": [
+    {
+      "id": "5f0cb92ac72c830800e0ef80",
+      "name": "If you have 20 harems, what place that you must go?",
+      "type": "OBJECTIVE",
+      "attributes": null,
+      "choices": [
         {
-            "label": "Berlin",
-            "isCorrectAnswer": false
+          "label": "Berlin",
+          "isCorrectAnswer": false
         },
         {
-            "label": "Leipzig",
-            "isCorrectAnswer": false
+          "label": "Leipzig",
+          "isCorrectAnswer": false
         },
         {
-            "label": "Munich",
-            "isCorrectAnswer": true
+          "label": "Munich",
+          "isCorrectAnswer": true
         },
         {
-            "label": "Zurich",
-            "isCorrectAnswer": false
+          "label": "Zurich",
+          "isCorrectAnswer": false
         }
-    ]
-}
+      ]
+    }
   ],
   "categories": [
     "math",
