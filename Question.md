@@ -6,7 +6,7 @@ for get all questions
 [
   {
     "id": 1,
-    "name": "If you have 20 harems, what place that you must go?",
+    "name": "What place that you must go?",
     "type": "OBJECTIVE",
     "choices": [
       {
