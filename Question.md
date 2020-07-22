@@ -95,7 +95,11 @@ Request Body
     }
   ],
   "categories": [
-    "history"
+      {
+        "label": "history",
+        "backgroundColor": "#2d2a4a",
+        "color": "#ffffff"
+      }
   ]
 }
 ```
@@ -126,7 +130,11 @@ Http Status: 201 (CREATED)
     }
   ],
   "categories": [
-    "history"
+      {
+        "label": "history",
+        "backgroundColor": "#2d2a4a",
+        "color": "#ffffff"
+      }
   ]
 }
 ```
