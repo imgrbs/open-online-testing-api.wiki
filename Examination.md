@@ -33,8 +33,16 @@
     }
   ],
   "categories": [
-    "math",
-    "history"
+        {
+          "label": "computer",
+          "backgroundColor": "#2d2a4a",
+          "color": "#ffffff"
+        },
+        {
+          "label": "math",
+          "backgroundColor": "#000000",
+          "color": "#ffffff"
+        }
   ]
 }
 ```
