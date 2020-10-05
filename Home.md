@@ -1,4 +1,4 @@
-ยินดีตอนรับเข้าสู่วิกิของ Open Online Testing System (OOTS)
+ยินดีต้อนรับเข้าสู่วิกิของ Open Online Testing System (OOTS)
 
 ### Table of Contents
 - [Open Online Testing System (OOTS) Architecture](#open-online-testing-system-oots-architecture)
