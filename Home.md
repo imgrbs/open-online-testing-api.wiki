@@ -1,11 +1,16 @@
-Welcome to the depa-form-api wiki!
+ยินดีตอนรับเข้าสู่วิกิของ Open Online Testing System (OOTS)
+
 ### Table of Contents
-- [Overview of Open Online Testing System (OOTS)](/wiki)
-- [User Management]()
-- [Testpool Management]()
-- [Examination Management]()
-- [Grading]()
+- Open Online Testing System (OOTS) Architecture
+  - [Overview of Open Online Testing System (OOTS)](wiki)
+  - [User Management]()
+  - [Testpool Management]()
+  - [Examination Management]()
+  - [Grading]()
 - [Design Patterns]()
+
+## Open Online Testing System (OOTS) Architecture
+
 ### Overview of Open Online Testing System (OOTS)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ระบบ Open Online Testing System เรียกอีกชื่อว่า OOTS เป็นระบบจัดการสร้างข้อสอบ พร้อมทั้งสามารถนำไปจัดการสอบได้
 โดยระบบจัดทำขึ้นนั้นมีการวาง Software Architecture เพื่อให้ง่ายต่อการเพิ่มขยายฟีเจอร์ใหม่ ๆ ในอนาคต แอปพลิเคชันถูกแยกหน้าที่รับผิดชอบเป็น 3 ส่วนหลัก ได้แก่ Basic Standard View หรือ Presentation Layer เป็นส่วนที่ติดต่อกับผู้ใช้งานระบบ, Business Applications การประมวลผลข้อมูลที่ได้มาจากผู้ใช้ เพื่อจัดเก็บหรือแสดงผลกลับไปหาผู้ใช้ และ Database Layer ที่เป็นส่วนของฐานข้อมูลสำหรับจัดเก็บข้อมูลที่ผ่านการประมวลผลจากชั้น Business Applications 
