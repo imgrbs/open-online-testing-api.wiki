@@ -1,13 +1,13 @@
 ยินดีตอนรับเข้าสู่วิกิของ Open Online Testing System (OOTS)
 
 ### Table of Contents
-- Open Online Testing System (OOTS) Architecture
-  - [Overview of Open Online Testing System (OOTS)](wiki)
-  - [User Management]()
-  - [Testpool Management]()
-  - [Examination Management]()
-  - [Grading]()
-- [Design Patterns]()
+- [Open Online Testing System (OOTS) Architecture](#open-online-testing-system-oots-architecture)
+  - [Overview of Open Online Testing System (OOTS)](#overview-of-open-online-testing-system-oots)
+  - [User Management](#user-management)
+  - [Testpool Management](#testpool-management)
+  - [Examination Management](#examination-management)
+  - [Grading](#grading)
+- [Design Patterns](#design-patterns)
 
 ## Open Online Testing System (OOTS) Architecture
 
